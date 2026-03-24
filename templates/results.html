@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Results</title>
+</head>
+
+<body>
+    <h2>Search Results</h2>
+    {% if results %}
+    {% for gene in results %}
+    <div style="border: 1px solid #ccc; padding: 10px; margin-bottom: 10px;">
+        <h3>{{ gene.name }}</h3>
+        <p><strong>Organism:</strong> {{ gene.organism }}</p>
+        <p><strong>Description:</strong> {{ gene.description }}</p>
+    </div>
+    {% endfor %}
+    {% else %}
+    <p>No results found for that gene.</p>
+    {% endif %}
+    <br>
+    <a href="/">Back to Search</a>
+</body>
+
+</html>
